@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 4;
+      padding: 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .photo {
+      float: right;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #ccc;
+    }
+    h1, h2 {
+      margin-top: 0;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    label {
+      font-weight: bold;
+    }
+    input[type="file"] {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Profile Photo -->
+    <img src="c:\Users\Admin\Desktop\shreya\1000007541.jpg" alt="My Photo" class="photo">
+
+    <!-- Resume Info -->
+    <h1>Name:Atharva Sunil Gurav</h1>
+    <p><strong>Email:</strong> atharvagurav678@gmail.com</p>
+    <p><strong>Phone:</strong> +91749809****</p>
+    <p><strong>LinkedIn:</strong> linkedin.com/in/yourname</p>
+
+    <!-- Summary -->
+    <div class="section">
+      <h2>Professional Summary</h2>
+      <p>
+       <Skill:->1]Communication 2]Teamwork</Skill:->
+       
+      </p>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>Degree:</strong> B.Sc in Computer Science - Pune University (2030)</li>
+        <li><strong>Degree:</strong> M.Sc in Software Engineering - Kolhapur University (2033)</li>
+      </ul>
+    </div>
+
+    <!-- Experience -->
+    <div class="section">
+      <h2>Work Experience</h2>
+      <ul>
+        <li><strong>Company:</strong> Tech Corp — Software Engineer (2022–Present)</li>
+        <li><strong>Company:</strong> Web Solutions — Frontend Developer (2020–2022)</li>
+      </ul>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+      <h2>Skills</h2>
+      <p>HTML, CSS, JavaScript, React, Node.js, Python, Git, etc.</p>
+    </div>
+
+    <!-- Document Upload Section -->
+    <div class="section">
+      <h2>Upload Supporting Documents</h2>
+      <form action="/upload" method="post" enctype="multipart/form-data">
+        <label for="C:\Users\Admin\Documents\rasume">Upload Resume (PDF or DOC):</label><br>
+        <input type="file" name="resume" id="resume"><br><br>
+
+        <label for="C:\Users\Admin\Desktop\Workshop">Upload Certificates (ZIP or PDF):</label><br>
+        <input type="file" name="certificate" id="certificate"><br><br>
+
+        <button type="submit">Submit Documents</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
